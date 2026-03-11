@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\cKitchen.BlazorWebApp.HuyND.bundle.scp.css",
+      "PackagePath": "staticwebassets\\cKitchen.BlazorWebApp.HuyND.7stjntqcbe.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.cKitchen.BlazorWebApp.HuyND.props",
+      "PackagePath": "build\\cKitchen.BlazorWebApp.HuyND.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.cKitchen.BlazorWebApp.HuyND.props",
+      "PackagePath": "buildMultiTargeting\\cKitchen.BlazorWebApp.HuyND.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.cKitchen.BlazorWebApp.HuyND.props",
+      "PackagePath": "buildTransitive\\cKitchen.BlazorWebApp.HuyND.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.cKitchen.BlazorWebApp.HuyND.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.cKitchen.BlazorWebApp.HuyND.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

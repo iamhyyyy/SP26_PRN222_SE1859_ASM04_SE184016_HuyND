@@ -1,0 +1,58 @@
+﻿@page "/inventoryhuynds"
+@using Microsoft.EntityFrameworkCore
+@using Microsoft.AspNetCore.Components.QuickGrid
+@using cKitchen.Entities.HuyND.Models
+@using cKitchen.Repositories.HuyND.DBContext
+@* @implements IAsyncDisposable *@
+@* @inject IDbContextFactory<cKitchen.Repositories.HuyND.DBContext.CentralKitchenFranchiseDBContext> DbFactory *@
+@inject cKitchen.Services.HuyND.IInventoryHuyNDService _inventoryHuyNdService
+
+<PageTitle>Index</PageTitle>
+
+<h1>Index</h1>
+
+<p>
+    <a href="inventoryhuynds/create">Create New</a>
+</p>
+
+@* <QuickGrid Class="table" Items="context.InventoryHuyNds"> *@
+<QuickGrid Class="table" Items="inventoryHuyNds">
+    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.ItemName" />
+    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.Quantity" />
+    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.Unit" />
+    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.ExpiryDate" />
+    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.BatchNumber" />
+    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.Status" />
+    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.CreatedDate" />
+    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.UpdatedDate" />
+    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.Cost" />
+    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.IsActive" />
+    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.CentralKitchenKhaiVpmid" />
+    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.InventoryLocationHuyNdid" />
+
+    <TemplateColumn Context="inventoryhuynd">
+        <a href="@($"inventoryhuynds/edit?inventoryhuyndid={inventoryhuynd.InventoryHuyNdid}")">Edit</a> |
+        <a href="@($"inventoryhuynds/details?inventoryhuyndid={inventoryhuynd.InventoryHuyNdid}")">Details</a> |
+        <a href="@($"inventoryhuynds/delete?inventoryhuyndid={inventoryhuynd.InventoryHuyNdid}")">Delete</a>
+    </TemplateColumn>
+</QuickGrid>
+
+@code {
+    // private CentralKitchenFranchiseDBContext context = default!;
+	private IQueryable<InventoryHuyNd> inventoryHuyNds = default!;
+
+    protected override async Task OnInitializedAsync()
+    {
+        // context = DbFactory.CreateDbContext();
+        try
+        {
+			inventoryHuyNds = (await _inventoryHuyNdService.GetAllAsync()).AsQueryable();
+		}
+		catch (Exception ex)
+		{
+			throw new Exception(ex.Message);
+		}
+    }
+
+    // public async ValueTask DisposeAsync() => await context.DisposeAsync();
+}

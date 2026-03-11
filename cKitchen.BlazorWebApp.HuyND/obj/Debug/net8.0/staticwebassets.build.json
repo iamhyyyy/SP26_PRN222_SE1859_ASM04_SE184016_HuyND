@@ -1,0 +1,764 @@
+{
+  "Version": 1,
+  "Hash": "dLOQf68kfcn9y46jj1bYOmIYGDR5r+hQUtiPLzEzb7I=",
+  "Source": "cKitchen.BlazorWebApp.HuyND",
+  "BasePath": "_content/cKitchen.BlazorWebApp.HuyND",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "cKitchen.BlazorWebApp.HuyND\\wwwroot",
+      "Source": "cKitchen.BlazorWebApp.HuyND",
+      "ContentRoot": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\",
+      "BasePath": "_content/cKitchen.BlazorWebApp.HuyND",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\LENOVO\\.nuget\\packages\\microsoft.aspnetcore.components.quickgrid\\8.0.23\\staticwebassets\\Microsoft.AspNetCore.Components.QuickGrid.bundle.scp.css",
+      "SourceId": "Microsoft.AspNetCore.Components.QuickGrid",
+      "SourceType": "Package",
+      "ContentRoot": "C:\\Users\\LENOVO\\.nuget\\packages\\microsoft.aspnetcore.components.quickgrid\\8.0.23\\staticwebassets\\",
+      "BasePath": "_content/Microsoft.AspNetCore.Components.QuickGrid",
+      "RelativePath": "Microsoft.AspNetCore.Components.QuickGrid.bundle.scp.css",
+      "AssetKind": "All",
+      "AssetMode": "Reference",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ProjectBundle",
+      "Fingerprint": "25o87uqmvr",
+      "Integrity": "Nuu0BHvGBlwN6c5FSVjV9yxX0YPfwg3ufdOucRJCOz0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\LENOVO\\.nuget\\packages\\microsoft.aspnetcore.components.quickgrid\\8.0.23\\staticwebassets\\Microsoft.AspNetCore.Components.QuickGrid.bundle.scp.css"
+    },
+    {
+      "Identity": "C:\\Users\\LENOVO\\.nuget\\packages\\microsoft.aspnetcore.components.quickgrid\\8.0.23\\staticwebassets\\QuickGrid.razor.js",
+      "SourceId": "Microsoft.AspNetCore.Components.QuickGrid",
+      "SourceType": "Package",
+      "ContentRoot": "C:\\Users\\LENOVO\\.nuget\\packages\\microsoft.aspnetcore.components.quickgrid\\8.0.23\\staticwebassets\\",
+      "BasePath": "_content/Microsoft.AspNetCore.Components.QuickGrid",
+      "RelativePath": "QuickGrid.razor.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "eu7w3d5g1a",
+      "Integrity": "tnamWuQ2F5I2J8hbtBt4/9i8Mb2y2o+9Tepj5tUrSdU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\LENOVO\\.nuget\\packages\\microsoft.aspnetcore.components.quickgrid\\8.0.23\\staticwebassets\\QuickGrid.razor.js"
+    },
+    {
+      "Identity": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\obj\\Debug\\net8.0\\scopedcss\\bundle\\cKitchen.BlazorWebApp.HuyND.styles.css",
+      "SourceId": "cKitchen.BlazorWebApp.HuyND",
+      "SourceType": "Computed",
+      "ContentRoot": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
+      "BasePath": "_content/cKitchen.BlazorWebApp.HuyND",
+      "RelativePath": "cKitchen.BlazorWebApp.HuyND#[.{fingerprint}]?.styles.css",
+      "AssetKind": "All",
+      "AssetMode": "CurrentProject",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ApplicationBundle",
+      "Fingerprint": "f7wgt0yw9y",
+      "Integrity": "C2Rsq2i6DLQ332uHGDCANv4ehvf6J4y1d1jG5/Ftqlw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\obj\\Debug\\net8.0\\scopedcss\\bundle\\cKitchen.BlazorWebApp.HuyND.styles.css"
+    },
+    {
+      "Identity": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\cKitchen.BlazorWebApp.HuyND.bundle.scp.css",
+      "SourceId": "cKitchen.BlazorWebApp.HuyND",
+      "SourceType": "Computed",
+      "ContentRoot": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
+      "BasePath": "_content/cKitchen.BlazorWebApp.HuyND",
+      "RelativePath": "cKitchen.BlazorWebApp.HuyND#[.{fingerprint}]!.bundle.scp.css",
+      "AssetKind": "All",
+      "AssetMode": "Reference",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ProjectBundle",
+      "Fingerprint": "7stjntqcbe",
+      "Integrity": "h8hFEneZ1Y9eQcJ9ek04mgYUGkSeHVFIG+qhTsXbzGc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\cKitchen.BlazorWebApp.HuyND.bundle.scp.css"
+    },
+    {
+      "Identity": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\app.css",
+      "SourceId": "cKitchen.BlazorWebApp.HuyND",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\",
+      "BasePath": "_content/cKitchen.BlazorWebApp.HuyND",
+      "RelativePath": "app#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "da95v2qkru",
+      "Integrity": "u9qEka1auR7E3rd3/8/j8hkQdSOYj9bRJ4nYiFDR1sE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\app.css"
+    },
+    {
+      "Identity": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "SourceId": "cKitchen.BlazorWebApp.HuyND",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\",
+      "BasePath": "_content/cKitchen.BlazorWebApp.HuyND",
+      "RelativePath": "bootstrap/bootstrap.min#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "bpk8xqwxhs",
+      "Integrity": "z8OR40MowJ8GgK6P89Y+hiJK5+cclzFHzLhFQLL92bg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Identity": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "SourceId": "cKitchen.BlazorWebApp.HuyND",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\",
+      "BasePath": "_content/cKitchen.BlazorWebApp.HuyND",
+      "RelativePath": "bootstrap/bootstrap.min.css#[.{fingerprint}]?.map",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "8inm30yfxf",
+      "Integrity": "gBwg2tmA0Ci2u54gMF1jNCVku6vznarkLS6D76htNNQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Identity": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\favicon.png",
+      "SourceId": "cKitchen.BlazorWebApp.HuyND",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\",
+      "BasePath": "_content/cKitchen.BlazorWebApp.HuyND",
+      "RelativePath": "favicon#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ifv42okdf2",
+      "Integrity": "4mWsDy3aHl36ZbGt8zByK7Pvd4kRUoNgTYzRnwmPHwg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\favicon.png"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "_content/Microsoft.AspNetCore.Components.QuickGrid/Microsoft.AspNetCore.Components.QuickGrid.bundle.scp.css",
+      "AssetFile": "C:\\Users\\LENOVO\\.nuget\\packages\\microsoft.aspnetcore.components.quickgrid\\8.0.23\\staticwebassets\\Microsoft.AspNetCore.Components.QuickGrid.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8251"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Nuu0BHvGBlwN6c5FSVjV9yxX0YPfwg3ufdOucRJCOz0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 09 Dec 2025 21:41:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Nuu0BHvGBlwN6c5FSVjV9yxX0YPfwg3ufdOucRJCOz0="
+        }
+      ]
+    },
+    {
+      "Route": "_content/Microsoft.AspNetCore.Components.QuickGrid/QuickGrid.razor.js",
+      "AssetFile": "C:\\Users\\LENOVO\\.nuget\\packages\\microsoft.aspnetcore.components.quickgrid\\8.0.23\\staticwebassets\\QuickGrid.razor.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2563"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tnamWuQ2F5I2J8hbtBt4/9i8Mb2y2o+9Tepj5tUrSdU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 09 Dec 2025 21:17:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tnamWuQ2F5I2J8hbtBt4/9i8Mb2y2o+9Tepj5tUrSdU="
+        }
+      ]
+    },
+    {
+      "Route": "app.css",
+      "AssetFile": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\app.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2591"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"u9qEka1auR7E3rd3/8/j8hkQdSOYj9bRJ4nYiFDR1sE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 06:29:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-u9qEka1auR7E3rd3/8/j8hkQdSOYj9bRJ4nYiFDR1sE="
+        }
+      ]
+    },
+    {
+      "Route": "app.da95v2qkru.css",
+      "AssetFile": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\app.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2591"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"u9qEka1auR7E3rd3/8/j8hkQdSOYj9bRJ4nYiFDR1sE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 06:29:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "da95v2qkru"
+        },
+        {
+          "Name": "label",
+          "Value": "app.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-u9qEka1auR7E3rd3/8/j8hkQdSOYj9bRJ4nYiFDR1sE="
+        }
+      ]
+    },
+    {
+      "Route": "bootstrap/bootstrap.min.bpk8xqwxhs.css",
+      "AssetFile": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "162720"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"z8OR40MowJ8GgK6P89Y+hiJK5+cclzFHzLhFQLL92bg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 06:29:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bpk8xqwxhs"
+        },
+        {
+          "Name": "label",
+          "Value": "bootstrap/bootstrap.min.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-z8OR40MowJ8GgK6P89Y+hiJK5+cclzFHzLhFQLL92bg="
+        }
+      ]
+    },
+    {
+      "Route": "bootstrap/bootstrap.min.css",
+      "AssetFile": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "162720"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"z8OR40MowJ8GgK6P89Y+hiJK5+cclzFHzLhFQLL92bg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 06:29:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-z8OR40MowJ8GgK6P89Y+hiJK5+cclzFHzLhFQLL92bg="
+        }
+      ]
+    },
+    {
+      "Route": "bootstrap/bootstrap.min.css.8inm30yfxf.map",
+      "AssetFile": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "449111"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"gBwg2tmA0Ci2u54gMF1jNCVku6vznarkLS6D76htNNQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 06:29:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8inm30yfxf"
+        },
+        {
+          "Name": "label",
+          "Value": "bootstrap/bootstrap.min.css.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-gBwg2tmA0Ci2u54gMF1jNCVku6vznarkLS6D76htNNQ="
+        }
+      ]
+    },
+    {
+      "Route": "bootstrap/bootstrap.min.css.map",
+      "AssetFile": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "449111"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"gBwg2tmA0Ci2u54gMF1jNCVku6vznarkLS6D76htNNQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 06:29:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-gBwg2tmA0Ci2u54gMF1jNCVku6vznarkLS6D76htNNQ="
+        }
+      ]
+    },
+    {
+      "Route": "cKitchen.BlazorWebApp.HuyND.7stjntqcbe.bundle.scp.css",
+      "AssetFile": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\cKitchen.BlazorWebApp.HuyND.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5937"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"h8hFEneZ1Y9eQcJ9ek04mgYUGkSeHVFIG+qhTsXbzGc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 06:30:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7stjntqcbe"
+        },
+        {
+          "Name": "label",
+          "Value": "cKitchen.BlazorWebApp.HuyND.bundle.scp.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-h8hFEneZ1Y9eQcJ9ek04mgYUGkSeHVFIG+qhTsXbzGc="
+        }
+      ]
+    },
+    {
+      "Route": "cKitchen.BlazorWebApp.HuyND.bundle.scp.css",
+      "AssetFile": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\cKitchen.BlazorWebApp.HuyND.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5937"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"h8hFEneZ1Y9eQcJ9ek04mgYUGkSeHVFIG+qhTsXbzGc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 06:30:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-h8hFEneZ1Y9eQcJ9ek04mgYUGkSeHVFIG+qhTsXbzGc="
+        }
+      ]
+    },
+    {
+      "Route": "cKitchen.BlazorWebApp.HuyND.f7wgt0yw9y.styles.css",
+      "AssetFile": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\obj\\Debug\\net8.0\\scopedcss\\bundle\\cKitchen.BlazorWebApp.HuyND.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6059"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"C2Rsq2i6DLQ332uHGDCANv4ehvf6J4y1d1jG5/Ftqlw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 06:36:32 GMT"
+        },
+        {
+          "Name": "Link",
+          "Value": "<_content/Microsoft.AspNetCore.Components.QuickGrid/Microsoft.AspNetCore.Components.QuickGrid.bundle.scp.css>; rel=\"preload\"; as=\"style\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "f7wgt0yw9y"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-C2Rsq2i6DLQ332uHGDCANv4ehvf6J4y1d1jG5/Ftqlw="
+        },
+        {
+          "Name": "label",
+          "Value": "cKitchen.BlazorWebApp.HuyND.styles.css"
+        }
+      ]
+    },
+    {
+      "Route": "cKitchen.BlazorWebApp.HuyND.styles.css",
+      "AssetFile": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\obj\\Debug\\net8.0\\scopedcss\\bundle\\cKitchen.BlazorWebApp.HuyND.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6059"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"C2Rsq2i6DLQ332uHGDCANv4ehvf6J4y1d1jG5/Ftqlw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 06:36:32 GMT"
+        },
+        {
+          "Name": "Link",
+          "Value": "<_content/Microsoft.AspNetCore.Components.QuickGrid/Microsoft.AspNetCore.Components.QuickGrid.bundle.scp.css>; rel=\"preload\"; as=\"style\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-C2Rsq2i6DLQ332uHGDCANv4ehvf6J4y1d1jG5/Ftqlw="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.ifv42okdf2.png",
+      "AssetFile": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\favicon.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1148"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4mWsDy3aHl36ZbGt8zByK7Pvd4kRUoNgTYzRnwmPHwg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 06:29:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ifv42okdf2"
+        },
+        {
+          "Name": "label",
+          "Value": "favicon.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4mWsDy3aHl36ZbGt8zByK7Pvd4kRUoNgTYzRnwmPHwg="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.png",
+      "AssetFile": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\wwwroot\\favicon.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1148"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4mWsDy3aHl36ZbGt8zByK7Pvd4kRUoNgTYzRnwmPHwg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 06:29:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4mWsDy3aHl36ZbGt8zByK7Pvd4kRUoNgTYzRnwmPHwg="
+        }
+      ]
+    }
+  ]
+}

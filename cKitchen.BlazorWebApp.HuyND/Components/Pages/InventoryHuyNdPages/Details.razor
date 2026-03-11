@@ -1,0 +1,68 @@
+﻿@page "/inventoryhuynds/details"
+@using Microsoft.EntityFrameworkCore
+@using cKitchen.Entities.HuyND.Models
+@inject IDbContextFactory<cKitchen.Repositories.HuyND.DBContext.CentralKitchenFranchiseDBContext> DbFactory
+@inject NavigationManager NavigationManager
+
+<PageTitle>Details</PageTitle>
+
+<h1>Details</h1>
+
+<div>
+    <h2>InventoryHuyNd</h2>
+    <hr />
+    @if (inventoryhuynd is null)
+    {
+        <p><em>Loading...</em></p>
+    }
+    else {
+        <dl class="row">
+            <dt class="col-sm-2">ItemName</dt>
+            <dd class="col-sm-10">@inventoryhuynd.ItemName</dd>
+            <dt class="col-sm-2">Quantity</dt>
+            <dd class="col-sm-10">@inventoryhuynd.Quantity</dd>
+            <dt class="col-sm-2">Unit</dt>
+            <dd class="col-sm-10">@inventoryhuynd.Unit</dd>
+            <dt class="col-sm-2">ExpiryDate</dt>
+            <dd class="col-sm-10">@inventoryhuynd.ExpiryDate</dd>
+            <dt class="col-sm-2">BatchNumber</dt>
+            <dd class="col-sm-10">@inventoryhuynd.BatchNumber</dd>
+            <dt class="col-sm-2">Status</dt>
+            <dd class="col-sm-10">@inventoryhuynd.Status</dd>
+            <dt class="col-sm-2">CreatedDate</dt>
+            <dd class="col-sm-10">@inventoryhuynd.CreatedDate</dd>
+            <dt class="col-sm-2">UpdatedDate</dt>
+            <dd class="col-sm-10">@inventoryhuynd.UpdatedDate</dd>
+            <dt class="col-sm-2">Cost</dt>
+            <dd class="col-sm-10">@inventoryhuynd.Cost</dd>
+            <dt class="col-sm-2">IsActive</dt>
+            <dd class="col-sm-10">@inventoryhuynd.IsActive</dd>
+            <dt class="col-sm-2">CentralKitchenKhaiVpmid</dt>
+            <dd class="col-sm-10">@inventoryhuynd.CentralKitchenKhaiVpmid</dd>
+            <dt class="col-sm-2">InventoryLocationHuyNdid</dt>
+            <dd class="col-sm-10">@inventoryhuynd.InventoryLocationHuyNdid</dd>
+        </dl>
+        <div>
+            <a href="@($"/inventoryhuynds/edit?inventoryhuyndid={inventoryhuynd.InventoryHuyNdid}")">Edit</a> |
+            <a href="@($"/inventoryhuynds")">Back to List</a>
+        </div>
+    }
+</div>
+
+@code {
+    private InventoryHuyNd? inventoryhuynd;
+
+    [SupplyParameterFromQuery]
+    private int InventoryHuyNdid { get; set; }
+
+    protected override async Task OnInitializedAsync()
+    {
+        using var context = DbFactory.CreateDbContext();
+        inventoryhuynd = await context.InventoryHuyNds.FirstOrDefaultAsync(m => m.InventoryHuyNdid == InventoryHuyNdid);
+
+        if (inventoryhuynd is null)
+        {
+            NavigationManager.NavigateTo("notfound");
+        }
+    }
+}

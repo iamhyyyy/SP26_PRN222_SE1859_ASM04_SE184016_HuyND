@@ -1,0 +1,151 @@
+﻿@page "/inventoryhuynds/create"
+@using Microsoft.EntityFrameworkCore
+@using cKitchen.Entities.HuyND.Models
+@* @inject IDbContextFactory<cKitchen.Repositories.HuyND.DBContext.CentralKitchenFranchiseDBContext> DbFactory *@
+@inject NavigationManager NavigationManager 
+@inject cKitchen.Services.HuyND.IInventoryHuyNDService _inventoryHuyNdService
+@inject cKitchen.Services.HuyND.InventoryLocationHuyNDService _inventoryLocationHuyNdService
+
+<PageTitle>Create</PageTitle>
+
+<h1>Create</h1>
+
+<h2>InventoryHuyNd</h2>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <EditForm method="post" Model="InventoryHuyNd" OnValidSubmit="AddInventoryHuyNd" FormName="create" Enhance>
+            <DataAnnotationsValidator />
+            <ValidationSummary class="text-danger" role="alert"/>
+            <div class="mb-3">
+                <label for="itemname" class="form-label">ItemName:</label> 
+                <InputText id="itemname" @bind-Value="InventoryHuyNd.ItemName" class="form-control" /> 
+                <ValidationMessage For="() => InventoryHuyNd.ItemName" class="text-danger" /> 
+            </div>        
+            <div class="mb-3">
+                <label for="quantity" class="form-label">Quantity:</label> 
+                <InputNumber id="quantity" @bind-Value="InventoryHuyNd.Quantity" class="form-control" /> 
+                <ValidationMessage For="() => InventoryHuyNd.Quantity" class="text-danger" /> 
+            </div>        
+            <div class="mb-3">
+                <label for="unit" class="form-label">Unit:</label> 
+                <InputText id="unit" @bind-Value="InventoryHuyNd.Unit" class="form-control" /> 
+                <ValidationMessage For="() => InventoryHuyNd.Unit" class="text-danger" /> 
+            </div>        
+            <div class="mb-3">
+                <label for="expirydate" class="form-label">ExpiryDate:</label> 
+                <InputDate id="expirydate" @bind-Value="InventoryHuyNd.ExpiryDate" class="form-control" /> 
+                <ValidationMessage For="() => InventoryHuyNd.ExpiryDate" class="text-danger" /> 
+            </div>        
+            <div class="mb-3">
+                <label for="batchnumber" class="form-label">BatchNumber:</label> 
+                <InputText id="batchnumber" @bind-Value="InventoryHuyNd.BatchNumber" class="form-control" /> 
+                <ValidationMessage For="() => InventoryHuyNd.BatchNumber" class="text-danger" /> 
+            </div>        
+            <div class="mb-3">
+                <label for="status" class="form-label">Status:</label> 
+                <InputNumber id="status" @bind-Value="InventoryHuyNd.Status" class="form-control" /> 
+                <ValidationMessage For="() => InventoryHuyNd.Status" class="text-danger" /> 
+            </div>        
+            <div class="mb-3">
+                <label for="createddate" class="form-label">CreatedDate:</label> 
+                <InputDate id="createddate" @bind-Value="InventoryHuyNd.CreatedDate" class="form-control" /> 
+                <ValidationMessage For="() => InventoryHuyNd.CreatedDate" class="text-danger" /> 
+            </div>        
+            <div class="mb-3">
+                <label for="updateddate" class="form-label">UpdatedDate:</label> 
+                <InputDate id="updateddate" @bind-Value="InventoryHuyNd.UpdatedDate" class="form-control" /> 
+                <ValidationMessage For="() => InventoryHuyNd.UpdatedDate" class="text-danger" /> 
+            </div>        
+            <div class="mb-3">
+                <label for="cost" class="form-label">Cost:</label> 
+                <InputNumber id="cost" @bind-Value="InventoryHuyNd.Cost" class="form-control" /> 
+                <ValidationMessage For="() => InventoryHuyNd.Cost" class="text-danger" /> 
+            </div>        
+            <div class="mb-3">
+                <label for="isactive" class="form-label">IsActive:</label> 
+                <InputCheckbox id="isactive" @bind-Value="InventoryHuyNd.IsActive" class="form-check-input" /> 
+                <ValidationMessage For="() => InventoryHuyNd.IsActive" class="text-danger" /> 
+            </div>        
+            <div class="mb-3">
+                <label for="centralkitchenkhaivpmid" class="form-label">CentralKitchenKhaiVpmid:</label> 
+                <InputNumber id="centralkitchenkhaivpmid" @bind-Value="InventoryHuyNd.CentralKitchenKhaiVpmid" class="form-control" /> 
+                <ValidationMessage For="() => InventoryHuyNd.CentralKitchenKhaiVpmid" class="text-danger" /> 
+            </div>        
+            @* <div class="mb-3"> *@
+            @*     <label for="inventorylocationhuyndid" class="form-label">InventoryLocationHuyNdid:</label>  *@
+            @*     <InputNumber id="inventorylocationhuyndid" @bind-Value="InventoryHuyNd.InventoryLocationHuyNdid" class="form-control" />  *@
+            @*     <ValidationMessage For="() => InventoryHuyNd.InventoryLocationHuyNdid" class="text-danger" />  *@
+            @* </div>         *@
+            <div class="mb-3">
+                <label for="inventorylocationhuyndid" class="form-label">Inventory Location:</label>
+                <InputSelect id="inventorylocationhuyndid" @bind-Value="InventoryHuyNd.InventoryLocationHuyNdid" class="form-control">
+                    <option value="0">-- Choose Location --</option>
+                    @if (locations != null)
+                    {
+                        @foreach (var loc in locations)
+                        {
+                            <option value="@loc.InventoryLocationHuyNdid">@loc.LocationName</option>
+                        }
+                    }
+                </InputSelect>
+                <ValidationMessage For="() => InventoryHuyNd.InventoryLocationHuyNdid" class="text-danger" />
+            </div>
+            <button type="submit" class="btn btn-primary">Create</button>
+        </EditForm>
+    </div>
+</div>
+
+<div>
+    <a href="/inventoryhuynds">Back to List</a>
+</div>
+
+@code {
+    [SupplyParameterFromForm]
+    private InventoryHuyNd InventoryHuyNd { get; set; } = new();
+    private List<InventoryHuyNd> inventoryHuyNds { get; set; } = new();
+    private List<InventoryLocationHuyNd> locations { get; set; } = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            locations = await _inventoryLocationHuyNdService.GetAllAsync();
+            inventoryHuyNds = await _inventoryHuyNdService.GetAllAsync();
+			InventoryHuyNd = new InventoryHuyNd
+				{
+					CreatedDate = DateTime.Now,
+					UpdatedDate = DateTime.Now,
+                    CentralKitchenKhaiVpmid = 1
+				};
+		}
+		catch (Exception ex)
+		{
+			throw new Exception(ex.Message);
+        }
+    }
+
+    // To protect from overposting attacks, see https://learn.microsoft.com/aspnet/core/blazor/forms/#mitigate-overposting-attacks.
+    private async Task AddInventoryHuyNd()
+    {
+        // using var context = DbFactory.CreateDbContext();
+        // context.InventoryHuyNds.Add(InventoryHuyNd);
+        // await context.SaveChangesAsync();
+        //NavigationManager.NavigateTo("/inventoryhuynds");
+
+		try
+		{
+            var result = await _inventoryHuyNdService.CreateAsync(InventoryHuyNd);
+
+            if(result > 0) NavigationManager.NavigateTo("/inventoryhuynds");
+
+		}
+		catch (Exception ex)
+		{
+			throw new Exception(ex.Message);
+		}
+	
+
+        
+    }
+}
