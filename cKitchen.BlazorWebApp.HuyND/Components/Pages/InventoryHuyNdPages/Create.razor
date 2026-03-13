@@ -49,12 +49,12 @@
             </div>        
             <div class="mb-3">
                 <label for="createddate" class="form-label">CreatedDate:</label> 
-                <InputDate id="createddate" @bind-Value="InventoryHuyNd.CreatedDate" class="form-control" /> 
+                <InputDate id="createddate" @bind-Value="InventoryHuyNd.CreatedDate" class="form-control" readonly/> 
                 <ValidationMessage For="() => InventoryHuyNd.CreatedDate" class="text-danger" /> 
             </div>        
             <div class="mb-3">
                 <label for="updateddate" class="form-label">UpdatedDate:</label> 
-                <InputDate id="updateddate" @bind-Value="InventoryHuyNd.UpdatedDate" class="form-control" /> 
+                <InputDate id="updateddate" @bind-Value="InventoryHuyNd.UpdatedDate" class="form-control" readonly/> 
                 <ValidationMessage For="() => InventoryHuyNd.UpdatedDate" class="text-danger" /> 
             </div>        
             <div class="mb-3">
@@ -69,7 +69,7 @@
             </div>        
             <div class="mb-3">
                 <label for="centralkitchenkhaivpmid" class="form-label">CentralKitchenKhaiVpmid:</label> 
-                <InputNumber id="centralkitchenkhaivpmid" @bind-Value="InventoryHuyNd.CentralKitchenKhaiVpmid" class="form-control" /> 
+                <InputNumber id="centralkitchenkhaivpmid" @bind-Value="InventoryHuyNd.CentralKitchenKhaiVpmid" class="form-control" readonly/> 
                 <ValidationMessage For="() => InventoryHuyNd.CentralKitchenKhaiVpmid" class="text-danger" /> 
             </div>        
             @* <div class="mb-3"> *@
@@ -79,16 +79,20 @@
             @* </div>         *@
             <div class="mb-3">
                 <label for="inventorylocationhuyndid" class="form-label">Inventory Location:</label>
-                <InputSelect id="inventorylocationhuyndid" @bind-Value="InventoryHuyNd.InventoryLocationHuyNdid" class="form-control">
-                    <option value="0">-- Choose Location --</option>
-                    @if (locations != null)
+                <InputSelect TValue="int"
+                             id="inventorylocationhuyndid"
+                             @bind-Value="InventoryHuyNd.InventoryLocationHuyNdid"
+                             class="form-control">
+
+                    @foreach (var loc in locations)
                     {
-                        @foreach (var loc in locations)
-                        {
-                            <option value="@loc.InventoryLocationHuyNdid">@loc.LocationName</option>
-                        }
+                        <option value="@loc.InventoryLocationHuyNdid">
+                            @loc.InventoryLocationHuyNdid - @loc.LocationName
+                        </option>
                     }
+
                 </InputSelect>
+
                 <ValidationMessage For="() => InventoryHuyNd.InventoryLocationHuyNdid" class="text-danger" />
             </div>
             <button type="submit" class="btn btn-primary">Create</button>
@@ -112,16 +116,10 @@
         {
             locations = await _inventoryLocationHuyNdService.GetAllAsync();
             inventoryHuyNds = await _inventoryHuyNdService.GetAllAsync();
-			InventoryHuyNd = new InventoryHuyNd
-				{
-					CreatedDate = DateTime.Now,
-					UpdatedDate = DateTime.Now,
-                    CentralKitchenKhaiVpmid = 1
-				};
-		}
-		catch (Exception ex)
-		{
-			throw new Exception(ex.Message);
+        }
+        catch (Exception ex)
+        {
+            throw new Exception(ex.Message);
         }
     }
 
@@ -133,19 +131,23 @@
         // await context.SaveChangesAsync();
         //NavigationManager.NavigateTo("/inventoryhuynds");
 
-		try
-		{
-            var result = await _inventoryHuyNdService.CreateAsync(InventoryHuyNd);
-
-            if(result > 0) NavigationManager.NavigateTo("/inventoryhuynds");
+        var result = 0;
+		InventoryHuyNd.CreatedDate = DateTime.Now;
+		InventoryHuyNd.UpdatedDate = DateTime.Now;
+        InventoryHuyNd.CentralKitchenKhaiVpmid = 1; 
+        try
+        {
+            Console.WriteLine($"LocationId: {InventoryHuyNd.InventoryLocationHuyNdid}");
+            result = await _inventoryHuyNdService.CreateAsync(InventoryHuyNd);
 
 		}
-		catch (Exception ex)
-		{
-			throw new Exception(ex.Message);
-		}
-	
+        catch (Exception ex)
+        {
+            Console.WriteLine(ex.InnerException?.Message);
+            throw;
+        }
+	    
+        if (result > 0) NavigationManager.NavigateTo("/inventoryhuynds");
 
-        
     }
 }

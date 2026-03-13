@@ -86,3 +86,4 @@ D:\FPTU\Semester7\PRN222\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\cKitchen.Servic
 D:\FPTU\Semester7\PRN222\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\cKitchen.Services.HuyND\obj\Debug\net8.0\refint\cKitchen.Services.HuyND.dll
 D:\FPTU\Semester7\PRN222\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\cKitchen.Services.HuyND\obj\Debug\net8.0\cKitchen.Services.HuyND.pdb
 D:\FPTU\Semester7\PRN222\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\cKitchen.Services.HuyND\obj\Debug\net8.0\ref\cKitchen.Services.HuyND.dll
+D:\FPTU\Semester7\PRN222\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\cKitchen.Services.HuyND\obj\Debug\net8.0\cKitchen.Services.HuyND.sourcelink.json

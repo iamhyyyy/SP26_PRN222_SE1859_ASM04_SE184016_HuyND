@@ -28,7 +28,8 @@ namespace cKitchen.Services.HuyND
             }
             catch (Exception ex)
             {
-                throw new Exception(ex.Message);
+                // Preserve the original exception (and inner exception) for EF/SQL debugging.
+                throw new Exception("Failed to create InventoryHuyNd. See inner exception for details.", ex);
             }
             //throw new NotImplementedException();
         }
@@ -46,7 +47,7 @@ namespace cKitchen.Services.HuyND
             }
             catch (Exception ex)
             {
-                throw new Exception(ex.Message);
+                throw new Exception($"Failed to delete InventoryHuyNd id={id}. See inner exception for details.", ex);
             }
             return false;
             //throw new NotImplementedException();
@@ -60,7 +61,7 @@ namespace cKitchen.Services.HuyND
             }
             catch (Exception ex)
             {
-                throw new Exception(ex.Message);
+                throw new Exception("Failed to load InventoryHuyNd list. See inner exception for details.", ex);
             }
         }
 
@@ -72,7 +73,7 @@ namespace cKitchen.Services.HuyND
             }
             catch (Exception ex)
             {
-                throw new Exception(ex.Message);
+                throw new Exception($"Failed to load InventoryHuyNd id={id}. See inner exception for details.", ex);
             }
             //throw new NotImplementedException();
         }
@@ -85,8 +86,7 @@ namespace cKitchen.Services.HuyND
             }
             catch (Exception ex)
             {
-                throw new Exception(ex.Message);
-                //throw;
+                throw new Exception("Failed to search InventoryHuyNd. See inner exception for details.", ex);
             }
             //throw new NotImplementedException();
         }
@@ -99,7 +99,7 @@ namespace cKitchen.Services.HuyND
             }
             catch (Exception ex)
             {
-                throw new Exception(ex.Message);
+                throw new Exception("Failed to update InventoryHuyNd. See inner exception for details.", ex);
             }
             //throw new NotImplementedException();
         }
