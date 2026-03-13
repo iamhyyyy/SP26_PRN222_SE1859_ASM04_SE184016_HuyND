@@ -1,8 +1,10 @@
 ﻿@page "/inventoryhuynds/delete"
 @using Microsoft.EntityFrameworkCore
 @using cKitchen.Entities.HuyND.Models
-@inject IDbContextFactory<cKitchen.Repositories.HuyND.DBContext.CentralKitchenFranchiseDBContext> DbFactory
+@* @inject IDbContextFactory<cKitchen.Repositories.HuyND.DBContext.CentralKitchenFranchiseDBContext> DbFactory *@
 @inject NavigationManager NavigationManager
+@inject cKitchen.Services.HuyND.IInventoryHuyNDService _inventoryHuyNdService
+
 
 <PageTitle>Delete</PageTitle>
 
@@ -80,8 +82,8 @@
 
     protected override async Task OnInitializedAsync()
     {
-        using var context = DbFactory.CreateDbContext();
-        inventoryhuynd = await context.InventoryHuyNds.FirstOrDefaultAsync(m => m.InventoryHuyNdid == InventoryHuyNdid);
+
+        inventoryhuynd = await _inventoryHuyNdService.GetByIdAsync(InventoryHuyNdid);
 
         if (inventoryhuynd is null)
         {
@@ -91,9 +93,17 @@
 
     private async Task DeleteInventoryHuyNd()
     {
-        using var context = DbFactory.CreateDbContext();
-        context.InventoryHuyNds.Remove(inventoryhuynd!);
-        await context.SaveChangesAsync();
-        NavigationManager.NavigateTo("/inventoryhuynds");
+        var result = false;
+        try
+        {
+            result = await _inventoryHuyNdService.DeleteAsync(InventoryHuyNdid);
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine(ex.InnerException?.Message);
+            throw;
+        }
+        
+        if (result) NavigationManager.NavigateTo("/inventoryhuynds");
     }
 }

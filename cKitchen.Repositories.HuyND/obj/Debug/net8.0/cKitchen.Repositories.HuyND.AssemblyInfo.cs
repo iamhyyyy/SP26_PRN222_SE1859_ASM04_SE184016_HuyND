@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("cKitchen.Repositories.HuyND")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1e29a736e0613f45a9252f9545a21cf09739435c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4a7f851d8357b2af0661e6005e5cb52fc21855c8")]
 [assembly: System.Reflection.AssemblyProductAttribute("cKitchen.Repositories.HuyND")]
 [assembly: System.Reflection.AssemblyTitleAttribute("cKitchen.Repositories.HuyND")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
