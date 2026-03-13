@@ -1,8 +1,10 @@
 ﻿@page "/inventoryhuynds/edit"
 @using Microsoft.EntityFrameworkCore
 @using cKitchen.Entities.HuyND.Models
-@inject IDbContextFactory<cKitchen.Repositories.HuyND.DBContext.CentralKitchenFranchiseDBContext> DbFactory
+@* @inject IDbContextFactory<cKitchen.Repositories.HuyND.DBContext.CentralKitchenFranchiseDBContext> DbFactory *@
 @inject NavigationManager NavigationManager
+@inject cKitchen.Services.HuyND.IInventoryHuyNDService _inventoryHuyNdService
+@inject cKitchen.Services.HuyND.InventoryLocationHuyNDService _inventoryLocationHuyNdService
 
 <PageTitle>Edit</PageTitle>
 
@@ -54,12 +56,12 @@ else
                 </div>
                 <div class="mb-3">
                     <label for="createddate" class="form-label">CreatedDate:</label>
-                    <InputDate id="createddate" @bind-Value="InventoryHuyNd.CreatedDate" class="form-control" />
+                    <InputDate id="createddate" @bind-Value="InventoryHuyNd.CreatedDate" class="form-control" readonly/>
                     <ValidationMessage For="() => InventoryHuyNd.CreatedDate" class="text-danger" />
                 </div>
                 <div class="mb-3">
                     <label for="updateddate" class="form-label">UpdatedDate:</label>
-                    <InputDate id="updateddate" @bind-Value="InventoryHuyNd.UpdatedDate" class="form-control" />
+                    <InputDate id="updateddate" @bind-Value="InventoryHuyNd.UpdatedDate" class="form-control" readonly/>
                     <ValidationMessage For="() => InventoryHuyNd.UpdatedDate" class="text-danger" />
                 </div>
                 <div class="mb-3">
@@ -74,12 +76,25 @@ else
                 </div>
                 <div class="mb-3">
                     <label for="centralkitchenkhaivpmid" class="form-label">CentralKitchenKhaiVpmid:</label>
-                    <InputNumber id="centralkitchenkhaivpmid" @bind-Value="InventoryHuyNd.CentralKitchenKhaiVpmid" class="form-control" />
+                    <InputNumber id="centralkitchenkhaivpmid" @bind-Value="InventoryHuyNd.CentralKitchenKhaiVpmid" class="form-control" readonly/>
                     <ValidationMessage For="() => InventoryHuyNd.CentralKitchenKhaiVpmid" class="text-danger" />
                 </div>
                 <div class="mb-3">
-                    <label for="inventorylocationhuyndid" class="form-label">InventoryLocationHuyNdid:</label>
-                    <InputNumber id="inventorylocationhuyndid" @bind-Value="InventoryHuyNd.InventoryLocationHuyNdid" class="form-control" />
+                    <label for="inventorylocationhuyndid" class="form-label">Inventory Location:</label>
+                    <InputSelect TValue="int"
+                                 id="inventorylocationhuyndid"
+                                 @bind-Value="InventoryHuyNd.InventoryLocationHuyNdid"
+                                 class="form-control">
+
+                        @foreach (var loc in locations)
+                        {
+                            <option value="@loc.InventoryLocationHuyNdid">
+                                @loc.InventoryLocationHuyNdid - @loc.LocationName
+                            </option>
+                        }
+
+                    </InputSelect>
+
                     <ValidationMessage For="() => InventoryHuyNd.InventoryLocationHuyNdid" class="text-danger" />
                 </div>
                 <button type="submit" class="btn btn-primary">Save</button>
@@ -99,14 +114,29 @@ else
     [SupplyParameterFromForm]
     private InventoryHuyNd? InventoryHuyNd { get; set; }
 
+    // [SupplyParameterFromForm]
+    // private InventoryHuyNd InventoryHuyNd { get; set; } = new();
+    private List<InventoryHuyNd> inventoryHuyNds { get; set; } = new();
+    private List<InventoryLocationHuyNd> locations { get; set; } = new();
+
     protected override async Task OnInitializedAsync()
     {
-        using var context = DbFactory.CreateDbContext();
-        InventoryHuyNd ??= await context.InventoryHuyNds.FirstOrDefaultAsync(m => m.InventoryHuyNdid == InventoryHuyNdid);
-
-        if (InventoryHuyNd is null)
+        try
         {
-            NavigationManager.NavigateTo("notfound");
+
+            InventoryHuyNd ??= await _inventoryHuyNdService.GetByIdAsync(InventoryHuyNdid);
+
+            if (InventoryHuyNd is null)
+            {
+                NavigationManager.NavigateTo("notfound");
+            }
+
+            locations = await _inventoryLocationHuyNdService.GetAllAsync();
+            inventoryHuyNds = await _inventoryHuyNdService.GetAllAsync();
+        }
+        catch (Exception ex)
+        {
+            throw new Exception(ex.Message);
         }
     }
 
@@ -114,31 +144,24 @@ else
     // For more information, see https://learn.microsoft.com/aspnet/core/blazor/forms/#mitigate-overposting-attacks.
     private async Task UpdateInventoryHuyNd()
     {
-        using var context = DbFactory.CreateDbContext();
-        context.Attach(InventoryHuyNd!).State = EntityState.Modified;
-
+        var result = 0;
+        InventoryHuyNd.UpdatedDate = DateTime.Now;
         try
         {
-            await context.SaveChangesAsync();
+			result = await _inventoryHuyNdService.UpdateAsync(InventoryHuyNd);
         }
-        catch (DbUpdateConcurrencyException)
+        catch (Exception ex)
         {
-            if (!InventoryHuyNdExists(InventoryHuyNd!.InventoryHuyNdid))
-            {
-                NavigationManager.NavigateTo("notfound");
-            }
-            else
-            {
-                throw;
-            }
+            Console.WriteLine(ex.InnerException?.Message);
+            throw;
         }
 
         NavigationManager.NavigateTo("/inventoryhuynds");
     }
 
-    private bool InventoryHuyNdExists(int inventoryhuyndid)
-    {
-        using var context = DbFactory.CreateDbContext();
-        return context.InventoryHuyNds.Any(e => e.InventoryHuyNdid == inventoryhuyndid);
-    }
+    // private bool InventoryHuyNdExists(int inventoryhuyndid)
+    // {
+    //     using var context = DbFactory.CreateDbContext();
+    //     return context.InventoryHuyNds.Any(e => e.InventoryHuyNdid == inventoryhuyndid);
+    // }
 }
