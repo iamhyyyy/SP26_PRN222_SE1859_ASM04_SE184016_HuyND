@@ -3,20 +3,23 @@
   "WorkspaceRootPath": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7A33E535-1D42-494D-8465-3EFD36659CC2}|cKitchen.BlazorWebApp.HuyND\\cKitchen.BlazorWebApp.HuyND.csproj|d:\\fptu\\semester7\\prn222\\sp26_prn222_se1859_asm04_se184016_huynd\\ckitchen.blazorwebapp.huynd\\components\\pages\\inventoryhuyndpages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7A33E535-1D42-494D-8465-3EFD36659CC2}|cKitchen.BlazorWebApp.HuyND\\cKitchen.BlazorWebApp.HuyND.csproj|solutionrelative:ckitchen.blazorwebapp.huynd\\components\\pages\\inventoryhuyndpages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM01_SE184016_HuyND\\cKitchen.MVCWebApp.HuyND\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A33E535-1D42-494D-8465-3EFD36659CC2}|cKitchen.BlazorWebApp.HuyND\\cKitchen.BlazorWebApp.HuyND.csproj|d:\\fptu\\semester7\\prn222\\sp26_prn222_se1859_asm04_se184016_huynd\\ckitchen.blazorwebapp.huynd\\components\\pages\\inventoryhuyndpages\\delete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7A33E535-1D42-494D-8465-3EFD36659CC2}|cKitchen.BlazorWebApp.HuyND\\cKitchen.BlazorWebApp.HuyND.csproj|solutionrelative:ckitchen.blazorwebapp.huynd\\components\\pages\\inventoryhuyndpages\\delete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{455A4F11-A8EF-EEBC-7087-1B7A8B0109C4}|cKitchen.Repositories.HuyND\\cKitchen.Repositories.HuyND.csproj|d:\\fptu\\semester7\\prn222\\sp26_prn222_se1859_asm04_se184016_huynd\\ckitchen.repositories.huynd\\dbcontext\\centralkitchenfranchisedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{455A4F11-A8EF-EEBC-7087-1B7A8B0109C4}|cKitchen.Repositories.HuyND\\cKitchen.Repositories.HuyND.csproj|solutionrelative:ckitchen.repositories.huynd\\dbcontext\\centralkitchenfranchisedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7A33E535-1D42-494D-8465-3EFD36659CC2}|cKitchen.BlazorWebApp.HuyND\\cKitchen.BlazorWebApp.HuyND.csproj|d:\\fptu\\semester7\\prn222\\sp26_prn222_se1859_asm04_se184016_huynd\\ckitchen.blazorwebapp.huynd\\components\\pages\\inventoryhuyndpages\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A33E535-1D42-494D-8465-3EFD36659CC2}|cKitchen.BlazorWebApp.HuyND\\cKitchen.BlazorWebApp.HuyND.csproj|solutionrelative:ckitchen.blazorwebapp.huynd\\components\\pages\\inventoryhuyndpages\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7A33E535-1D42-494D-8465-3EFD36659CC2}|cKitchen.BlazorWebApp.HuyND\\cKitchen.BlazorWebApp.HuyND.csproj|d:\\fptu\\semester7\\prn222\\sp26_prn222_se1859_asm04_se184016_huynd\\ckitchen.blazorwebapp.huynd\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7A33E535-1D42-494D-8465-3EFD36659CC2}|cKitchen.BlazorWebApp.HuyND\\cKitchen.BlazorWebApp.HuyND.csproj|solutionrelative:ckitchen.blazorwebapp.huynd\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A33E535-1D42-494D-8465-3EFD36659CC2}|cKitchen.BlazorWebApp.HuyND\\cKitchen.BlazorWebApp.HuyND.csproj|d:\\fptu\\semester7\\prn222\\sp26_prn222_se1859_asm04_se184016_huynd\\ckitchen.blazorwebapp.huynd\\components\\pages\\inventoryhuyndpages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A33E535-1D42-494D-8465-3EFD36659CC2}|cKitchen.BlazorWebApp.HuyND\\cKitchen.BlazorWebApp.HuyND.csproj|solutionrelative:ckitchen.blazorwebapp.huynd\\components\\pages\\inventoryhuyndpages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{455A4F11-A8EF-EEBC-7087-1B7A8B0109C4}|cKitchen.Repositories.HuyND\\cKitchen.Repositories.HuyND.csproj|d:\\fptu\\semester7\\prn222\\sp26_prn222_se1859_asm04_se184016_huynd\\ckitchen.repositories.huynd\\dbcontext\\centralkitchenfranchisedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{455A4F11-A8EF-EEBC-7087-1B7A8B0109C4}|cKitchen.Repositories.HuyND\\cKitchen.Repositories.HuyND.csproj|solutionrelative:ckitchen.repositories.huynd\\dbcontext\\centralkitchenfranchisedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{772551F0-B024-823E-5107-C55621997C05}|cKitchen.Entities.HuyND\\cKitchen.Entities.HuyND.csproj|d:\\fptu\\semester7\\prn222\\sp26_prn222_se1859_asm04_se184016_huynd\\ckitchen.entities.huynd\\models\\inventoryhuynd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -38,27 +41,41 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM01_SE184016_HuyND\\cKitchen.MVCWebApp.HuyND\\Program.cs",
+              "RelativeDocumentMoniker": "..\\SP26_PRN222_SE1859_ASM01_SE184016_HuyND\\cKitchen.MVCWebApp.HuyND\\Program.cs",
+              "ToolTip": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM01_SE184016_HuyND\\cKitchen.MVCWebApp.HuyND\\Program.cs",
+              "RelativeToolTip": "..\\SP26_PRN222_SE1859_ASM01_SE184016_HuyND\\cKitchen.MVCWebApp.HuyND\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T07:42:00.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.razor",
+              "DocumentMoniker": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\Components\\Pages\\InventoryHuyNdPages\\Details.razor",
+              "RelativeDocumentMoniker": "cKitchen.BlazorWebApp.HuyND\\Components\\Pages\\InventoryHuyNdPages\\Details.razor",
+              "ToolTip": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\Components\\Pages\\InventoryHuyNdPages\\Details.razor",
+              "RelativeToolTip": "cKitchen.BlazorWebApp.HuyND\\Components\\Pages\\InventoryHuyNdPages\\Details.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T07:34:57.218Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Delete.razor",
-              "DocumentMoniker": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\Components\\Pages\\InventoryHuyNdPages\\Delete.razor",
-              "RelativeDocumentMoniker": "cKitchen.BlazorWebApp.HuyND\\Components\\Pages\\InventoryHuyNdPages\\Delete.razor",
-              "ToolTip": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\Components\\Pages\\InventoryHuyNdPages\\Delete.razor",
-              "RelativeToolTip": "cKitchen.BlazorWebApp.HuyND\\Components\\Pages\\InventoryHuyNdPages\\Delete.razor",
-              "ViewState": "AgIAAFQAAAAAAAAAAAAAAGgAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-13T07:39:17.277Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "CentralKitchenFranchiseDBContext.cs",
               "DocumentMoniker": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.Repositories.HuyND\\DBContext\\CentralKitchenFranchiseDBContext.cs",
               "RelativeDocumentMoniker": "cKitchen.Repositories.HuyND\\DBContext\\CentralKitchenFranchiseDBContext.cs",
@@ -70,7 +87,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "InventoryHuyNd.cs",
               "DocumentMoniker": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.Entities.HuyND\\Models\\InventoryHuyNd.cs",
               "RelativeDocumentMoniker": "cKitchen.Entities.HuyND\\Models\\InventoryHuyNd.cs",
@@ -82,7 +99,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\appsettings.json",
               "RelativeDocumentMoniker": "cKitchen.BlazorWebApp.HuyND\\appsettings.json",
@@ -94,7 +111,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\Program.cs",
               "RelativeDocumentMoniker": "cKitchen.BlazorWebApp.HuyND\\Program.cs",
@@ -102,24 +119,25 @@
               "RelativeToolTip": "cKitchen.BlazorWebApp.HuyND\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-10T06:50:48.179Z"
+              "WhenOpened": "2026-03-10T06:50:48.179Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Index.razor",
               "DocumentMoniker": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\Components\\Pages\\InventoryHuyNdPages\\Index.razor",
               "RelativeDocumentMoniker": "cKitchen.BlazorWebApp.HuyND\\Components\\Pages\\InventoryHuyNdPages\\Index.razor",
               "ToolTip": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\Components\\Pages\\InventoryHuyNdPages\\Index.razor",
               "RelativeToolTip": "cKitchen.BlazorWebApp.HuyND\\Components\\Pages\\InventoryHuyNdPages\\Index.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-03-10T06:38:41.964Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "NavMenu.razor",
               "DocumentMoniker": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.BlazorWebApp.HuyND\\Components\\Layout\\NavMenu.razor",
               "RelativeDocumentMoniker": "cKitchen.BlazorWebApp.HuyND\\Components\\Layout\\NavMenu.razor",

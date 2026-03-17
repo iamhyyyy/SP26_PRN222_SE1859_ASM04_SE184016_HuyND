@@ -1,0 +1,10 @@
+@namespace cKitchen.BlazorWebApp.HuyND.Components.Auth
+@inject NavigationManager Nav
+
+@code {
+    protected override void OnInitialized()
+    {
+        Nav.NavigateTo("/Account/Forbidden", forceLoad: true);
+    }
+}
+

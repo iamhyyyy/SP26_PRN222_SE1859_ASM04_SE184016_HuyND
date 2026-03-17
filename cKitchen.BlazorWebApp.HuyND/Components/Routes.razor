@@ -1,6 +1,28 @@
-﻿<Router AppAssembly="typeof(Program).Assembly">
-    <Found Context="routeData">
-        <RouteView RouteData="routeData" DefaultLayout="typeof(Layout.MainLayout)" />
-        <FocusOnNavigate RouteData="routeData" Selector="h1" />
-    </Found>
-</Router>
+@using Microsoft.AspNetCore.Components.Authorization
+@inject NavigationManager Nav
+
+<CascadingAuthenticationState>
+    <Router AppAssembly="typeof(Program).Assembly">
+        <Found Context="routeData">
+            <AuthorizeRouteView RouteData="routeData" DefaultLayout="typeof(Layout.MainLayout)">
+                <NotAuthorized>
+                    @if (context.User.Identity?.IsAuthenticated ?? false)
+                    {
+                        Nav.NavigateTo("/Account/Forbidden", forceLoad: true);
+                        <p class="m-3">Redirecting...</p>
+                    }
+                    else
+                    {
+                        var returnUrl = Nav.ToBaseRelativePath(Nav.Uri);
+                        var url = string.IsNullOrWhiteSpace(returnUrl)
+                            ? "/Account/Login"
+                            : $"/Account/Login?returnUrl={Uri.EscapeDataString("/" + returnUrl)}";
+                        Nav.NavigateTo(url, forceLoad: true);
+                        <p class="m-3">Redirecting to login...</p>
+                    }
+                </NotAuthorized>
+            </AuthorizeRouteView>
+            <FocusOnNavigate RouteData="routeData" Selector="h1" />
+        </Found>
+    </Router>
+</CascadingAuthenticationState>

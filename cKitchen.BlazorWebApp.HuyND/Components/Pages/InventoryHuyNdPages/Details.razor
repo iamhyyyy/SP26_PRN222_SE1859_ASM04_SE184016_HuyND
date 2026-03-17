@@ -1,8 +1,11 @@
-﻿@page "/inventoryhuynds/details"
+@page "/inventoryhuynds/details"
+@attribute [Microsoft.AspNetCore.Authorization.Authorize]
 @using Microsoft.EntityFrameworkCore
 @using cKitchen.Entities.HuyND.Models
-@inject IDbContextFactory<cKitchen.Repositories.HuyND.DBContext.CentralKitchenFranchiseDBContext> DbFactory
+@* @inject IDbContextFactory<cKitchen.Repositories.HuyND.DBContext.CentralKitchenFranchiseDBContext> DbFactory *@
 @inject NavigationManager NavigationManager
+@inject cKitchen.Services.HuyND.IInventoryHuyNDService _inventoryHuyNdService
+@inject cKitchen.Services.HuyND.InventoryLocationHuyNDService _inventoryLocationHuyNdService
 
 <PageTitle>Details</PageTitle>
 
@@ -57,12 +60,13 @@
 
     protected override async Task OnInitializedAsync()
     {
-        using var context = DbFactory.CreateDbContext();
-        inventoryhuynd = await context.InventoryHuyNds.FirstOrDefaultAsync(m => m.InventoryHuyNdid == InventoryHuyNdid);
-
+        // using var context = DbFactory.CreateDbContext();
+        // inventoryhuynd = await context.InventoryHuyNds.FirstOrDefaultAsync(m => m.InventoryHuyNdid == InventoryHuyNdid);
+        inventoryhuynd = await _inventoryHuyNdService.GetByIdAsync(InventoryHuyNdid);
         if (inventoryhuynd is null)
         {
             NavigationManager.NavigateTo("notfound");
         }
     }
+
 }

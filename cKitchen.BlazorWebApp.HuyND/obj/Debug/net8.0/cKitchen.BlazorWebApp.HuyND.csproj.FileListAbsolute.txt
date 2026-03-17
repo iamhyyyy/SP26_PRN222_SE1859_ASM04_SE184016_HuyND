@@ -267,4 +267,5 @@ D:\FPTU\Semester7\PRN222\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\cKitchen.Blazor
 D:\FPTU\Semester7\PRN222\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\cKitchen.BlazorWebApp.HuyND\obj\Debug\net8.0\cKitchen.BlazorWebApp.HuyND.csproj.AssemblyReference.cache
 D:\FPTU\Semester7\PRN222\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\cKitchen.BlazorWebApp.HuyND\obj\Debug\net8.0\cKitchen.13B91322.Up2Date
 D:\FPTU\Semester7\PRN222\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\cKitchen.BlazorWebApp.HuyND\obj\Debug\net8.0\cKitchen.BlazorWebApp.HuyND.sourcelink.json
-D:\FPTU\Semester7\PRN222\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\cKitchen.BlazorWebApp.HuyND\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\FPTU\Semester7\PRN222\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\cKitchen.BlazorWebApp.HuyND\obj\Debug\net8.0\cKitchen.BlazorWebApp.HuyND.RazorAssemblyInfo.cache
+D:\FPTU\Semester7\PRN222\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\cKitchen.BlazorWebApp.HuyND\obj\Debug\net8.0\cKitchen.BlazorWebApp.HuyND.RazorAssemblyInfo.cs

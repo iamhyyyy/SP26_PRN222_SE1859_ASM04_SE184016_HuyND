@@ -32,6 +32,14 @@ build_property.EnableCodeStyleSeverity =
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBcHAucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
+[D:/FPTU/Semester7/PRN222/SP26_PRN222_SE1859_ASM04_SE184016_HuyND/cKitchen.BlazorWebApp.HuyND/Components/Auth/RedirectToForbidden.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBdXRoXFJlZGlyZWN0VG9Gb3JiaWRkZW4ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/FPTU/Semester7/PRN222/SP26_PRN222_SE1859_ASM04_SE184016_HuyND/cKitchen.BlazorWebApp.HuyND/Components/Auth/RedirectToLogin.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBdXRoXFJlZGlyZWN0VG9Mb2dpbi5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
 [D:/FPTU/Semester7/PRN222/SP26_PRN222_SE1859_ASM04_SE184016_HuyND/cKitchen.BlazorWebApp.HuyND/Components/Pages/Counter.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDb3VudGVyLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
@@ -83,3 +91,19 @@ build_metadata.AdditionalFiles.CssScope = b-qkl1fhuqtt
 [D:/FPTU/Semester7/PRN222/SP26_PRN222_SE1859_ASM04_SE184016_HuyND/cKitchen.BlazorWebApp.HuyND/Components/Layout/NavMenu.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTmF2TWVudS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = b-9enmsemoz7
+
+[D:/FPTU/Semester7/PRN222/SP26_PRN222_SE1859_ASM04_SE184016_HuyND/cKitchen.BlazorWebApp.HuyND/Components/Pages/Account/Forbidden.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBY2NvdW50XEZvcmJpZGRlbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/FPTU/Semester7/PRN222/SP26_PRN222_SE1859_ASM04_SE184016_HuyND/cKitchen.BlazorWebApp.HuyND/Components/Pages/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBY2NvdW50XExvZ2luLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/FPTU/Semester7/PRN222/SP26_PRN222_SE1859_ASM04_SE184016_HuyND/cKitchen.BlazorWebApp.HuyND/Components/Pages/Account/Logout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBY2NvdW50XExvZ291dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/FPTU/Semester7/PRN222/SP26_PRN222_SE1859_ASM04_SE184016_HuyND/cKitchen.BlazorWebApp.HuyND/Components/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xfVmlld0ltcG9ydHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 

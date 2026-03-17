@@ -1,0 +1,19 @@
+@namespace cKitchen.BlazorWebApp.HuyND.Components.Auth
+@using Microsoft.AspNetCore.Components
+@inject NavigationManager Nav
+
+@code {
+    protected override void OnInitialized()
+    {
+        var returnUrl = Nav.ToBaseRelativePath(Nav.Uri);
+        if (string.IsNullOrWhiteSpace(returnUrl))
+        {
+            Nav.NavigateTo("/Account/Login", forceLoad: true);
+            return;
+        }
+
+        var url = $"/Account/Login?returnUrl={Uri.EscapeDataString("/" + returnUrl)}";
+        Nav.NavigateTo(url, forceLoad: true);
+    }
+}
+

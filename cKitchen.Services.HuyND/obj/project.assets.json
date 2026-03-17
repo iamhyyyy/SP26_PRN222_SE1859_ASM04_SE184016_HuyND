@@ -3155,11 +3155,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "d:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.Services.HuyND\\cKitchen.Services.HuyND.csproj",
+      "projectUniqueName": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.Services.HuyND\\cKitchen.Services.HuyND.csproj",
       "projectName": "cKitchen.Services.HuyND",
-      "projectPath": "d:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.Services.HuyND\\cKitchen.Services.HuyND.csproj",
+      "projectPath": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.Services.HuyND\\cKitchen.Services.HuyND.csproj",
       "packagesPath": "C:\\Users\\LENOVO\\.nuget\\packages\\",
-      "outputPath": "d:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.Services.HuyND\\obj\\",
+      "outputPath": "D:\\FPTU\\Semester7\\PRN222\\SP26_PRN222_SE1859_ASM04_SE184016_HuyND\\cKitchen.Services.HuyND\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

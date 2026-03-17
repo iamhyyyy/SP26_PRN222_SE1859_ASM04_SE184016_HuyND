@@ -1,4 +1,5 @@
-﻿@page "/inventoryhuynds/create"
+@page "/inventoryhuynds/create"
+@attribute [Microsoft.AspNetCore.Authorization.Authorize]
 @using Microsoft.EntityFrameworkCore
 @using cKitchen.Entities.HuyND.Models
 @* @inject IDbContextFactory<cKitchen.Repositories.HuyND.DBContext.CentralKitchenFranchiseDBContext> DbFactory *@
@@ -49,12 +50,12 @@
             </div>        
             <div class="mb-3">
                 <label for="createddate" class="form-label">CreatedDate:</label> 
-                <InputDate id="createddate" @bind-Value="InventoryHuyNd.CreatedDate" class="form-control" readonly/> 
+                <InputDate id="createddate" @bind-Value="InventoryHuyNd.CreatedDate" class="form-control" /> 
                 <ValidationMessage For="() => InventoryHuyNd.CreatedDate" class="text-danger" /> 
             </div>        
             <div class="mb-3">
                 <label for="updateddate" class="form-label">UpdatedDate:</label> 
-                <InputDate id="updateddate" @bind-Value="InventoryHuyNd.UpdatedDate" class="form-control" readonly/> 
+                <InputDate id="updateddate" @bind-Value="InventoryHuyNd.UpdatedDate" class="form-control" /> 
                 <ValidationMessage For="() => InventoryHuyNd.UpdatedDate" class="text-danger" /> 
             </div>        
             <div class="mb-3">
