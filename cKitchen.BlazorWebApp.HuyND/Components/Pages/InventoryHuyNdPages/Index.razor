@@ -1,58 +1,255 @@
 ﻿@page "/inventoryhuynds"
+@rendermode InteractiveServer
 @using Microsoft.EntityFrameworkCore
 @using Microsoft.AspNetCore.Components.QuickGrid
 @using cKitchen.Entities.HuyND.Models
 @using cKitchen.Repositories.HuyND.DBContext
+@using Microsoft.AspNetCore.Components.QuickGrid
+@using System.Linq
+@using System
 @* @implements IAsyncDisposable *@
 @* @inject IDbContextFactory<cKitchen.Repositories.HuyND.DBContext.CentralKitchenFranchiseDBContext> DbFactory *@
 @inject cKitchen.Services.HuyND.IInventoryHuyNDService _inventoryHuyNdService
 
 <PageTitle>Index</PageTitle>
 
-<h1>Index</h1>
+<div class="container mt-4">
 
-<p>
-    <a href="inventoryhuynds/create">Create New</a>
-</p>
+    <div class="card shadow">
+        <div class="card-header d-flex justify-content-between align-items-center">
+            <h4 class="mb-0">Inventory  </h4>
 
-@* <QuickGrid Class="table" Items="context.InventoryHuyNds"> *@
-<QuickGrid Class="table" Items="inventoryHuyNds">
-    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.ItemName" />
-    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.Quantity" />
-    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.Unit" />
-    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.ExpiryDate" />
-    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.BatchNumber" />
-    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.Status" />
-    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.CreatedDate" />
-    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.UpdatedDate" />
-    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.Cost" />
-    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.IsActive" />
-    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.CentralKitchenKhaiVpmid" />
-    <PropertyColumn Property="inventoryhuynd => inventoryhuynd.InventoryLocationHuyNdid" />
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="form-group">
+                        <label class="control-label">BatchNum</label>
+                        <input type="text" id="batchNum" @bind="batchNum" class="form-control" />
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="form-group">
+                        <label class="control-label">Quantity(Qty)</label>
+                        <input type="number" id="quantity" @bind="quantityText" class="form-control" />
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="form-group">
+                        <label class="control-label">LocalName</label>
+                        <input type="text" id="localName" @bind="localName" class="form-control" />
+                    </div>
+                </div>
+                <div class="col-md-3 mt-4">
+                    <div class="form-group">
+                        <button type="button" class="btn btn-success me-1" @onclick="ApplyFilter">Search</button>
+                        <button type="button" class="btn btn-secondary" @onclick="ClearFilters">Clear</button>
+                    </div>
+                </div>
+            </div>
 
-    <TemplateColumn Context="inventoryhuynd">
-        <a href="@($"inventoryhuynds/edit?inventoryhuyndid={inventoryhuynd.InventoryHuyNdid}")">Edit</a> |
-        <a href="@($"inventoryhuynds/details?inventoryhuyndid={inventoryhuynd.InventoryHuyNdid}")">Details</a> |
-        <a href="@($"inventoryhuynds/delete?inventoryhuyndid={inventoryhuynd.InventoryHuyNdid}")">Delete</a>
-    </TemplateColumn>
-</QuickGrid>
+            <a class="btn btn-success" href="inventoryhuynds/create">
+                + Create New
+            </a>
+        </div>
 
-@code {
+        <div class="card-body">
+
+            <div class="mb-2">Found @inventoryHuyNds.Count item(s)</div>
+
+            <QuickGrid TItem="InventoryHuyNd"
+                       Class="table table-striped table-hover align-middle"
+                       Items="@(currentPageItems.AsQueryable())">
+
+                <PropertyColumn Title="Item Name"
+                                Property="i => i.ItemName" />
+
+                <PropertyColumn Title="Quantity"
+                                Property="i => i.Quantity" />
+
+                <PropertyColumn Title="Unit"
+                                Property="i => i.Unit" />
+
+                <TemplateColumn Title="Expiry Date" Context="i">
+                    @i.ExpiryDate?.ToString("dd/MM/yyyy")
+                </TemplateColumn>
+
+                <PropertyColumn Title="Batch"
+                                Property="i => i.BatchNumber" />
+
+                <TemplateColumn Title="Status" Context="i">
+                    @if (i.Status.ToString() == "Available")
+                    {
+                        <span class="badge bg-success">Available</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-secondary">@i.Status</span>
+                    }
+                </TemplateColumn>
+
+                <TemplateColumn Title="Cost" Context="i">
+				@i.Cost?.ToString()
+                </TemplateColumn>
+
+                <TemplateColumn Title="Local Name" Context="i">
+					@i.InventoryLocationHuyNd?.LocationName
+                </TemplateColumn>
+
+                <TemplateColumn Title="Actions" Context="i">
+                    <a class="btn btn-sm btn-warning me-1"
+                       href="@($"inventoryhuynds/edit?inventoryhuyndid={i.InventoryHuyNdid}")">
+                        Edit
+                    </a>
+
+                    <a class="btn btn-sm btn-info text-white me-1"
+                       href="@($"inventoryhuynds/details?inventoryhuyndid={i.InventoryHuyNdid}")">
+                        Details
+                    </a>
+
+                    <a class="btn btn-sm btn-danger"
+                       href="@($"inventoryhuynds/delete?inventoryhuyndid={i.InventoryHuyNdid}")">
+                        Delete
+                    </a>
+                </TemplateColumn>
+
+            </QuickGrid>
+            <div class="d-flex flex-column align-items-center mt-3">
+                <div class="mb-2">Page @currentPage / @TotalPages</div>
+                 <nav>
+                     <ul class="pagination">
+                        <li class="page-item">
+                            <button type="button" class="page-link" @onclick="PrevPage" disabled="@(currentPage == 1)">Previous</button>
+                        </li>
+                        @for (int p = 1; p <= TotalPages; p++)
+                        {
+                            <li class="page-item @(currentPage == p ? "active" : "")">
+                                <button type="button" class="page-link" @onclick="() => GoToPage(p)" disabled="@(currentPage == p)">@p</button>
+                            </li>
+                        }
+                        <li class="page-item">
+                            <button type="button" class="page-link" @onclick="NextPage" disabled="@(currentPage == TotalPages)">Next</button>
+                        </li>
+                     </ul>
+                 </nav>
+             </div>
+         </div>
+     </div>
+ 
+ </div>
+ 
+ @code {
     // private CentralKitchenFranchiseDBContext context = default!;
-	private IQueryable<InventoryHuyNd> inventoryHuyNds = default!;
+    // Use a concrete list so QuickGrid can perform client-side (in-memory) paging and filtering reliably
+    private List<InventoryHuyNd> allInventory = new();
+    private List<InventoryHuyNd> inventoryHuyNds = new();
 
+    // simple pager state
+    private int currentPage = 1;
+    private int itemsPerPage = 5; // keep consistent with previous PaginationState
+    private int TotalPages => Math.Max(1, (int)Math.Ceiling((double)inventoryHuyNds.Count / itemsPerPage));
+    private IEnumerable<InventoryHuyNd> currentPageItems => inventoryHuyNds.Skip((currentPage - 1) * itemsPerPage).Take(itemsPerPage);
+
+    // search fields bound to inputs
+    private string batchNum = string.Empty;
+    private string quantityText = string.Empty;
+    private string localName = string.Empty;
+
+    PaginationState pagination = new PaginationState
+    {
+        ItemsPerPage = 4
+    };
+   
     protected override async Task OnInitializedAsync()
     {
         // context = DbFactory.CreateDbContext();
         try
         {
-			inventoryHuyNds = (await _inventoryHuyNdService.GetAllAsync()).AsQueryable();
-		}
-		catch (Exception ex)
-		{
-			throw new Exception(ex.Message);
-		}
+            allInventory = (await _inventoryHuyNdService.GetAllAsync()).ToList();
+            inventoryHuyNds = allInventory.ToList();
+            currentPage = 1;
+        }
+        catch (Exception ex)
+        {
+            throw new Exception(ex.Message);
+        }
     }
 
-    // public async ValueTask DisposeAsync() => await context.DisposeAsync();
-}
+    private async Task ApplyFilter()
+    {
+        // If no filters, show full list
+        if (string.IsNullOrWhiteSpace(batchNum) && string.IsNullOrWhiteSpace(localName) && string.IsNullOrWhiteSpace(quantityText))
+        {
+            inventoryHuyNds = allInventory.ToList();
+            currentPage = 1;
+            StateHasChanged();
+            return;
+        }
+
+        var batch = batchNum?.Trim() ?? string.Empty;
+        var local = localName?.Trim() ?? string.Empty;
+        int qty = 0;
+        int.TryParse(quantityText?.Trim(), out qty);
+
+        try
+        {
+            var results = await _inventoryHuyNdService.SearchAsync(batch, qty, local);
+            inventoryHuyNds = results ?? new List<InventoryHuyNd>();
+            currentPage = 1;
+        }
+        catch (Exception)
+        {
+            // fallback to client-side filter on error
+            IEnumerable<InventoryHuyNd> query = allInventory;
+            if (!string.IsNullOrWhiteSpace(batchNum))
+            {
+                query = query.Where(i => !string.IsNullOrEmpty(i.BatchNumber) &&
+                                         i.BatchNumber.IndexOf(batchNum, StringComparison.OrdinalIgnoreCase) >= 0);
+            }
+            if (!string.IsNullOrWhiteSpace(localName))
+            {
+                query = query.Where(i => i.InventoryLocationHuyNd != null &&
+                                         !string.IsNullOrEmpty(i.InventoryLocationHuyNd.LocationName) &&
+                                         i.InventoryLocationHuyNd.LocationName.IndexOf(localName, StringComparison.OrdinalIgnoreCase) >= 0);
+            }
+            if (int.TryParse(quantityText, out var q))
+            {
+                query = query.Where(i => (i.Quantity ?? 0) == q);
+            }
+            inventoryHuyNds = query.ToList();
+            currentPage = 1;
+        }
+
+        // keep existing pagination state so Paginator stays bound
+        StateHasChanged();
+    }
+
+    private Task ClearFilters()
+    {
+        batchNum = string.Empty;
+        quantityText = string.Empty;
+        localName = string.Empty;
+        inventoryHuyNds = allInventory.ToList();
+        currentPage = 1;
+        StateHasChanged();
+        return Task.CompletedTask;
+    }
+
+    private void GoToPage(int page)
+    {
+        if (page < 1) page = 1;
+        if (page > TotalPages) page = TotalPages;
+        currentPage = page;
+        StateHasChanged();
+    }
+
+    private void PrevPage()
+    {
+        if (currentPage > 1) currentPage--;
+        StateHasChanged();
+    }
+
+    private void NextPage()
+    {
+        if (currentPage < TotalPages) currentPage++;
+        StateHasChanged();
+    }
+ }

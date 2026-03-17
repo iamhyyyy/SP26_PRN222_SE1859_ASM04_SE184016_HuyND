@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("cKitchen.BlazorWebApp.HuyND")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b840744b85376ef3310f6a62384e9b8846d7bfbb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+785b49e08e877cab2500c1fce3c0ce5a7e314a29")]
 [assembly: System.Reflection.AssemblyProductAttribute("cKitchen.BlazorWebApp.HuyND")]
 [assembly: System.Reflection.AssemblyTitleAttribute("cKitchen.BlazorWebApp.HuyND")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
